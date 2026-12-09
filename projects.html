@@ -8,145 +8,146 @@
       name="description"
       content="Проекты Ильи Замятина: CyberRES, Device Service, Booking Notifier и другие разработки."
     />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/personal.css" />
-    <link rel="stylesheet" href="css/workshop.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/projects.css" />
   </head>
-  <body class="personal-site">
-    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
-    <header class="personal-header">
-      <div class="personal-header-inner">
-        <a class="personal-name" href="index.html"
-          >Илья Замятин<span>Личное портфолио</span></a
-        >
-        <nav aria-label="Основная навигация">
-          <a href="index.html">Обо мне</a
-          ><a href="education.html">Образование</a
-          ><a href="projects.html" aria-current="page">Проекты</a
-          ><a href="personal.html">Личное</a>
+  <body class="site">
+    <a class="site__skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="index.html">
+          Илья Замятин
+          <span class="site-header__brand-detail">Личное портфолио</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Основная навигация">
+          <ul class="site-header__nav-list">
+            <li><a class="site-header__nav-link" href="index.html">Обо мне</a></li>
+            <li><a class="site-header__nav-link" href="education.html">Образование</a></li>
+            <li><a class="site-header__nav-link" href="projects.html" aria-current="page">Проекты</a></li>
+            <li><a class="site-header__nav-link" href="personal.html">Личное</a></li>
+          </ul>
         </nav>
       </div>
     </header>
-    <main id="main-content" class="personal-main">
-      <section class="personal-page-heading">
-        <h1>Проекты и практика</h1>
-        <p>
+    <main id="main-content" class="site-main">
+      <header class="site-page-heading">
+        <h1 class="site-page-heading__title heading heading--page">
+          Проекты и практика
+        </h1>
+        <p class="site-page-heading__description">
           Интерфейсы, серверные сервисы и автоматизация. В каждом кейсе —
           задача, устройство решения и примеры работы.
         </p>
-      </section>
-      <section
-        class="personal-section"
-        data-workshop
-        aria-label="Интерактивная мастерская"
-      ></section>
-      <section
-        class="personal-section first-section"
-        aria-labelledby="work-title"
-      >
+      </header>
+      <section class="site-section" aria-labelledby="work-title">
         <div class="section-heading">
-          <div>
-            <h2 id="work-title">Работа для Res Space</h2>
-            <p>Цифровые сервисы игровой площадки в Санкт-Петербурге.</p>
+          <div class="section-heading__copy">
+            <h2 id="work-title" class="heading heading--section">
+              Работа для Res Space
+            </h2>
+            <p class="section-heading__description">
+              Цифровые сервисы игровой площадки в Санкт-Петербурге.
+            </p>
           </div>
           <img
-            class="client-logo"
+            class="section-heading__aside projects__logo"
             src="assets/res-space-logo-stacked.svg"
             alt="Res Space"
             width="482"
             height="165"
           />
         </div>
-        <div class="personal-cases projects-list">
-          <article class="personal-case" id="cyberres">
-            <div class="case-image">
+        <div class="project-list">
+          <article class="project-card" id="cyberres">
+            <figure class="project-card__media" aria-hidden="true">
               <img src="assets/cyberres-dashboard.png" alt="" loading="lazy" />
-            </div>
-            <div class="case-copy">
-              <p class="case-kind">Игровая платформа</p>
-              <h3>CyberRES</h3>
-              <p>
+            </figure>
+            <div class="project-card__content">
+              <p class="project-card__kind">Игровая платформа</p>
+              <h3 class="project-card__title heading heading--case">CyberRES</h3>
+              <p class="project-card__description">
                 Создание матчей, лобби и турниров CS2. Интерфейсы для игроков
                 и администраторов, управление игровыми серверами.
               </p>
-              <p class="case-stack">React · FastAPI · Docker</p>
+              <p class="project-card__stack">React · FastAPI · Docker</p>
             </div>
           </article>
-          <article class="personal-case" id="device-service">
-            <div class="case-image">
+          <article class="project-card" id="device-service">
+            <figure class="project-card__media" aria-hidden="true">
               <img
                 src="assets/device-rental/01-catalog.jpg"
                 alt=""
                 loading="lazy"
               />
-            </div>
-            <div class="case-copy">
-              <p class="case-kind">Прокат оборудования</p>
-              <h3>Device Service</h3>
-              <p>
+            </figure>
+            <div class="project-card__content">
+              <p class="project-card__kind">Прокат оборудования</p>
+              <h3 class="project-card__title heading heading--case">Device Service</h3>
+              <p class="project-card__description">
                 Каталог игровых устройств, оформление заявок, выдача через
                 Telegram и управление остатками в админке.
               </p>
-              <p class="case-stack">Vue 3 · Node.js · Telegram</p>
+              <p class="project-card__stack">Vue 3 · Node.js · Telegram</p>
             </div>
           </article>
-          <article class="personal-case" id="booking-notifier">
-            <div class="case-image">
+          <article class="project-card" id="booking-notifier">
+            <figure class="project-card__media" aria-hidden="true">
               <img src="assets/booking/01-tg-new.png" alt="" loading="lazy" />
-            </div>
-            <div class="case-copy">
-              <p class="case-kind">Автоматизация бронирований</p>
-              <h3>Booking Notifier</h3>
-              <p>
+            </figure>
+            <div class="project-card__content">
+              <p class="project-card__kind">Автоматизация бронирований</p>
+              <h3 class="project-card__title heading heading--case">Booking Notifier</h3>
+              <p class="project-card__description">
                 Уведомления о новых бронях и отменах из SmartShell. Передача
                 событий команде через Telegram и Bitrix24.
               </p>
-              <p class="case-stack">Python · GraphQL · Bitrix24</p>
+              <p class="project-card__stack">Python · GraphQL · Bitrix24</p>
             </div>
           </article>
         </div>
       </section>
-      <section class="personal-section" aria-labelledby="archive-title">
-        <h2 id="archive-title">Другие разработки</h2>
+      <section class="site-section" aria-labelledby="archive-title">
+        <h2 id="archive-title" class="heading heading--section">
+          Другие разработки
+        </h2>
         <p>Предыдущие проекты и эксперименты.</p>
-        <div class="personal-archive">
-          <article>
-            <h3>CS Server Manager</h3>
+        <div class="project-archive">
+          <article class="project-archive__item">
+            <h3 class="project-archive__title heading heading--entry">
+              CS Server Manager
+            </h3>
             <p>
               Десктопное приложение для управления игровыми серверами CS2:
               настройки, консоль и плагины.
             </p>
-            <span>Electron · Vue 3</span>
+            <span class="project-archive__stack">Electron · Vue 3</span>
           </article>
-          <article>
-            <h3>Reviews Aggregator</h3>
+          <article class="project-archive__item">
+            <h3 class="project-archive__title heading heading--entry">
+              Reviews Aggregator
+            </h3>
             <p>
               Сбор отзывов с нескольких площадок и доставка новых сообщений
               в Telegram.
             </p>
-            <span>Python · Telegram</span>
+            <span class="project-archive__stack">Python · Telegram</span>
           </article>
         </div>
       </section>
     </main>
-    <footer class="personal-footer">
-      <div class="personal-footer-inner">
-        <div>
-          <a class="personal-name" href="index.html">Илья Замятин</a>
-          <p>Fullstack · Санкт-Петербург</p>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__identity">
+          <a class="site-footer__brand" href="index.html">Илья Замятин</a>
+          <p class="site-footer__location">Fullstack · Санкт-Петербург</p>
         </div>
-        <address>
-          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer"
-            >Написать в Telegram</a
-          ><a
-            href="https://github.com/KvaiGoyn"
-            target="_blank"
-            rel="noreferrer"
-            >GitHub</a
-          >
+        <address class="site-footer__links">
+          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer">
+            Написать в Telegram
+          </a>
+          <a href="https://github.com/KvaiGoyn" target="_blank" rel="noreferrer">GitHub</a>
         </address>
       </div>
     </footer>
-    <script src="js/workshop.js"></script>
   </body>
 </html>

@@ -1,57 +1,106 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'"
     />
     <title>Device Service — интерактивный каталог</title>
-    <link rel="stylesheet" href="original.css" />
+    <link rel="stylesheet" href="../../css/common.css" />
     <link rel="stylesheet" href="demo.css" />
-    <script src="demo.js?v=3" defer></script>
+    <script src="demo.js" defer></script>
   </head>
-  <body>
-    <main class="page">
-      <header class="hero">
-        <div class="hero-accent" aria-hidden="true"></div>
-        <h1 class="hero-title">
-          <span class="hero-l1">Каталог</span>
-          <span class="hero-l2">устройств</span>
+  <body class="catalog-demo-page">
+    <a class="catalog-demo__skip-link" href="#main-content">
+      Перейти к содержимому
+    </a>
+    <main class="catalog-demo" id="main-content">
+      <header class="catalog-hero">
+        <span class="catalog-hero__accent" aria-hidden="true"></span>
+        <h1 class="catalog-hero__title">
+          <span class="catalog-hero__title-line">Каталог</span>
+          <span class="catalog-hero__title-subline">устройств</span>
         </h1>
-        <div class="hero-divider" aria-hidden="true"></div>
-        <p class="hero-sub">
-          Выберите снаряжение для <strong class="hero-sub-num">ПК 07</strong>
+        <span class="catalog-hero__divider" aria-hidden="true"></span>
+        <p class="catalog-hero__description">
+          Выберите снаряжение для <strong class="catalog-hero__device">ПК 07</strong>
         </p>
       </header>
-      <div class="filters" role="group" aria-label="Категории">
-        <button data-filter="all" aria-pressed="true">Все</button>
-        <button data-filter="headset" aria-pressed="false">🎧 Гарнитуры</button>
-        <button data-filter="controller" aria-pressed="false">
+      <div class="catalog-filters" role="group" aria-label="Категории">
+        <button
+          class="catalog-filters__button"
+          type="button"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          Все
+        </button>
+        <button
+          class="catalog-filters__button"
+          type="button"
+          data-filter="headset"
+          aria-pressed="false"
+        >
+          🎧 Гарнитуры
+        </button>
+        <button
+          class="catalog-filters__button"
+          type="button"
+          data-filter="controller"
+          aria-pressed="false"
+        >
           🎮 Контроллеры
         </button>
       </div>
-      <section
-        class="grid"
-        id="catalog"
-        aria-label="Каталог устройств"
-      ></section>
-      <section class="basket" aria-labelledby="basket-title">
-        <h2 id="basket-title">Ваш заказ</h2>
-        <p id="basket-summary" aria-live="polite">Устройства пока не выбраны</p>
-        <button class="primary" id="checkout" disabled>Оформить заказ</button>
+      <section aria-labelledby="catalog-title">
+        <h2 class="catalog-demo__visually-hidden" id="catalog-title">
+          Каталог устройств
+        </h2>
+        <div class="device-grid" id="catalog"></div>
       </section>
-      <section id="order" hidden aria-live="polite">
-        <div class="order-icon" aria-hidden="true">✓</div>
-        <h2 id="order-title">Заказ создан</h2>
+      <section class="device-basket" aria-labelledby="basket-title">
+        <h2 class="device-basket__title" id="basket-title">Ваш заказ</h2>
+        <p class="device-basket__summary" data-basket-summary aria-live="polite">
+          Устройства пока не выбраны
+        </p>
+        <button
+          class="device-basket__checkout"
+          type="button"
+          data-checkout
+          disabled
+        >
+          Оформить заказ
+        </button>
+      </section>
+      <section
+        class="order-confirmation"
+        data-order-confirmation
+        aria-live="polite"
+        aria-labelledby="order-title"
+        hidden
+      >
+        <span class="order-confirmation__icon" aria-hidden="true">✓</span>
+        <h2 class="order-confirmation__title" id="order-title">Заказ создан</h2>
       </section>
     </main>
-    <dialog id="details" aria-labelledby="detail-name">
-      <button class="close" type="button" aria-label="Закрыть">×</button>
-      <img id="detail-image" alt="" />
-      <h2 id="detail-name"></h2>
-      <p id="detail-specs"></p>
+    <dialog
+      class="device-dialog"
+      data-device-dialog
+      aria-labelledby="detail-name"
+    >
+      <button
+        class="device-dialog__close"
+        type="button"
+        data-dialog-close
+        aria-label="Закрыть"
+      >
+        ×
+      </button>
+      <img class="device-dialog__image" data-detail-image alt="" />
+      <h2 class="device-dialog__title" data-detail-name id="detail-name"></h2>
+      <p class="device-dialog__specs" data-detail-specs></p>
     </dialog>
   </body>
 </html>

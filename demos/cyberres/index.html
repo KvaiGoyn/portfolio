@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
+    />
+    <title>CyberRES — интерактивная демонстрация</title>
+    <link rel="stylesheet" href="../../css/common.css" />
+    <link rel="stylesheet" href="../workshop.css" />
+    <script src="demo.js" defer></script>
+    <script src="../frame-size.js" defer></script>
+  </head>
+  <body class="site site--demo">
+    <main class="match">
+      <div class="match__scene" data-match-scene>
+        <div class="match__team">
+          <h4 class="match__team-name">Команда A</h4>
+          <span class="match__players" aria-hidden="true">● ● ● ● ●</span>
+          <span class="match__team-count">5 игроков</span>
+        </div>
+        <div class="match__center">
+          <span class="match__map" data-match-map>BO1 · 5 × 5</span>
+          <strong class="match__score" data-match-score>VS</strong>
+          <span class="match__status" data-match-status role="status">
+            Все игроки готовы
+          </span>
+        </div>
+        <div class="match__team match__team--away">
+          <h4 class="match__team-name">Команда B</h4>
+          <span class="match__players" aria-hidden="true">● ● ● ● ●</span>
+          <span class="match__team-count">5 игроков</span>
+        </div>
+      </div>
+      <section class="map-veto" aria-labelledby="veto-title">
+        <div class="map-veto__heading">
+          <div>
+            <h4 id="veto-title" class="map-veto__title">Вето карт</h4>
+            <p class="map-veto__description">
+              Исключайте карты по очереди. Последняя остаётся для матча.
+            </p>
+          </div>
+          <span class="map-veto__progress" data-veto-progress>0 / 6</span>
+        </div>
+        <p class="map-veto__turn" data-veto-turn role="status"></p>
+        <div class="map-veto__maps" data-veto-maps></div>
+        <ol class="map-veto__history" data-veto-history aria-label="История исключений"></ol>
+        <div class="map-veto__actions">
+          <button class="workshop__action map-veto__action" type="button" data-veto-undo disabled>
+            Отменить последний бан
+          </button>
+          <button class="workshop__action map-veto__action" type="button" data-veto-reset>
+            Начать заново
+          </button>
+          <button
+            class="workshop__action map-veto__action map-veto__action--start"
+            type="button"
+            data-match-start
+            disabled
+          >
+            Сначала завершите вето
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

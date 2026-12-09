@@ -8,109 +8,131 @@
       name="description"
       content="Образование Ильи Замятина: школа, ИТМО и дополнительные курсы."
     />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/personal.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/education.css" />
   </head>
-  <body class="personal-site">
-    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
-    <header class="personal-header">
-      <div class="personal-header-inner">
-        <a class="personal-name" href="index.html"
-          >Илья Замятин<span>Личное портфолио</span></a
-        >
-        <nav aria-label="Основная навигация">
-          <a href="index.html">Обо мне</a
-          ><a href="education.html" aria-current="page">Образование</a
-          ><a href="projects.html">Проекты</a><a href="personal.html">Личное</a>
+  <body class="site">
+    <a class="site__skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="index.html">
+          Илья Замятин
+          <span class="site-header__brand-detail">Личное портфолио</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Основная навигация">
+          <ul class="site-header__nav-list">
+            <li><a class="site-header__nav-link" href="index.html">Обо мне</a></li>
+            <li><a class="site-header__nav-link" href="education.html" aria-current="page">Образование</a></li>
+            <li><a class="site-header__nav-link" href="projects.html">Проекты</a></li>
+            <li><a class="site-header__nav-link" href="personal.html">Личное</a></li>
+          </ul>
         </nav>
       </div>
     </header>
-    <main id="main-content" class="personal-main">
-      <section class="personal-page-heading">
-        <h1>Образование</h1>
-        <p>Школа, университет и дополнительное обучение.</p>
-      </section>
-      <div class="education-list">
-        <section class="education-entry" aria-labelledby="school-title">
-          <div class="education-category">Среднее образование</div>
-          <div>
-            <h2 id="school-title">СУНЦ УрФУ</h2>
-            <p class="education-detail">Физтех</p>
-            <p>
+    <main id="main-content" class="site-main">
+      <header class="site-page-heading">
+        <h1 class="site-page-heading__title heading heading--page">Образование</h1>
+        <p class="site-page-heading__description">
+          Школа, университет и дополнительное обучение.
+        </p>
+      </header>
+      <div>
+        <section class="education__entry" aria-labelledby="school-title">
+          <p class="education__category">Среднее образование</p>
+          <div class="education__content">
+            <h2 id="school-title" class="education__title heading heading--section">
+              СУНЦ УрФУ
+            </h2>
+            <p class="education__detail">Физтех</p>
+            <p class="education__description">
               Школьное образование в специализированном учебно-научном центре
               УрФУ.
             </p>
           </div>
         </section>
-        <section class="education-entry" aria-labelledby="itmo-title">
-          <div class="education-category">Высшее образование</div>
-          <div>
-            <h2 id="itmo-title">Университет ИТМО</h2>
-            <p class="education-detail">3 курс · Трек «Веб-разработка»</p>
-            <p>
+        <section class="education__entry" aria-labelledby="itmo-title">
+          <p class="education__category">Высшее образование</p>
+          <div class="education__content">
+            <h2 id="itmo-title" class="education__title heading heading--section">
+              Университет ИТМО
+            </h2>
+            <p class="education__detail">3 курс · Трек «Веб-разработка»</p>
+            <p class="education__description">
               Учусь разрабатывать веб-приложения и применяю знания в собственных
               проектах: от интерфейсов до серверной логики и интеграций.
             </p>
           </div>
         </section>
-        <section class="education-entry" aria-labelledby="courses-title">
-          <div class="education-category">Дополнительное обучение</div>
-          <div>
-            <h2 id="courses-title">Курсы и самостоятельное изучение</h2>
-            <p>
+        <section class="education__entry" aria-labelledby="courses-title">
+          <p class="education__category">Дополнительное обучение</p>
+          <div class="education__content">
+            <h2 id="courses-title" class="education__title heading heading--section">
+              Курсы и самостоятельное изучение
+            </h2>
+            <p class="education__description">
               В моей базе знаний собраны учебные материалы по веб-разработке
               и устройству программных систем. Возвращаюсь к ним во время учёбы
               и работы над проектами.
             </p>
-            <ol class="career-history study-topics">
-              <li>
-                <h3>ASP.NET Core и REST API</h3>
-                <p>
-                  HTTP, маршрутизация, внедрение зависимостей и аутентификация.
-                  Материалы AspITMO.
-                </p>
+            <ol class="chronology education__topics">
+              <li class="chronology__item">
+                <article>
+                  <h3 class="chronology__title heading heading--entry">
+                    ASP.NET Core и REST API
+                  </h3>
+                  <p class="chronology__description">
+                    HTTP, маршрутизация, внедрение зависимостей и аутентификация.
+                    Материалы AspITMO.
+                  </p>
+                </article>
               </li>
-              <li>
-                <h3>Java и серверная разработка</h3>
-                <p>Коллекции, ввод-вывод, Jakarta EE, Spring MVC и JPA.</p>
+              <li class="chronology__item">
+                <article>
+                  <h3 class="chronology__title heading heading--entry">
+                    Java и серверная разработка
+                  </h3>
+                  <p class="chronology__description">
+                    Коллекции, ввод-вывод, Jakarta EE, Spring MVC и JPA.
+                  </p>
+                </article>
               </li>
-              <li>
-                <h3>Основы программных систем</h3>
-                <p>
-                  Программирование на C, архитектура ЭВМ, базы данных и шаблоны
-                  проектирования.
-                </p>
+              <li class="chronology__item">
+                <article>
+                  <h3 class="chronology__title heading heading--entry">
+                    Основы программных систем
+                  </h3>
+                  <p class="chronology__description">
+                    Программирование на C, архитектура ЭВМ, базы данных и шаблоны
+                    проектирования.
+                  </p>
+                </article>
               </li>
             </ol>
           </div>
         </section>
       </div>
-      <aside class="personal-note">
-        <h2>От обучения к практике</h2>
+      <aside class="education-note">
+        <h2 class="education-note__title heading heading--section">
+          От обучения к практике
+        </h2>
         <p>
           Практические задачи и реализованные решения собраны в профессиональных
           кейсах.
         </p>
-        <a class="personal-text-link" href="projects.html"
-          >Перейти к проектам</a
-        >
+        <a class="text-link" href="projects.html">Перейти к проектам</a>
       </aside>
     </main>
-    <footer class="personal-footer">
-      <div class="personal-footer-inner">
-        <div>
-          <a class="personal-name" href="index.html">Илья Замятин</a>
-          <p>Fullstack · Санкт-Петербург</p>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__identity">
+          <a class="site-footer__brand" href="index.html">Илья Замятин</a>
+          <p class="site-footer__location">Fullstack · Санкт-Петербург</p>
         </div>
-        <address>
-          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer"
-            >Написать в Telegram</a
-          ><a
-            href="https://github.com/KvaiGoyn"
-            target="_blank"
-            rel="noreferrer"
-            >GitHub</a
-          >
+        <address class="site-footer__links">
+          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer">
+            Написать в Telegram
+          </a>
+          <a href="https://github.com/KvaiGoyn" target="_blank" rel="noreferrer">GitHub</a>
         </address>
       </div>
     </footer>

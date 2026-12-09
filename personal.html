@@ -8,81 +8,81 @@
       name="description"
       content="Личные интересы и увлечения Ильи Замятина."
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/common.css" />
     <link rel="stylesheet" href="css/personal.css" />
   </head>
-  <body class="personal-site">
-    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
-    <header class="personal-header">
-      <div class="personal-header-inner">
-        <a class="personal-name" href="index.html"
-          >Илья Замятин<span>Личное портфолио</span></a
-        >
-        <nav aria-label="Основная навигация">
-          <a href="index.html">Обо мне</a
-          ><a href="education.html">Образование</a
-          ><a href="projects.html">Проекты</a
-          ><a href="personal.html" aria-current="page">Личное</a>
+  <body class="site">
+    <a class="site__skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="index.html">
+          Илья Замятин
+          <span class="site-header__brand-detail">Личное портфолио</span>
+        </a>
+        <nav class="site-header__nav" aria-label="Основная навигация">
+          <ul class="site-header__nav-list">
+            <li><a class="site-header__nav-link" href="index.html">Обо мне</a></li>
+            <li><a class="site-header__nav-link" href="education.html">Образование</a></li>
+            <li><a class="site-header__nav-link" href="projects.html">Проекты</a></li>
+            <li><a class="site-header__nav-link" href="personal.html" aria-current="page">Личное</a></li>
+          </ul>
         </nav>
       </div>
     </header>
-    <main id="main-content" class="personal-main">
-      <section class="personal-page-heading">
-        <h1>Вне работы</h1>
-        <p>Немного жизни за пределами учёбы и разработки.</p>
-      </section>
+    <main id="main-content" class="site-main">
+      <header class="site-page-heading">
+        <h1 class="site-page-heading__title heading heading--page">Вне работы</h1>
+        <p class="site-page-heading__description">
+          Немного жизни за пределами учёбы и разработки.
+        </p>
+      </header>
       <section
-        class="personal-section first-section personal-interests"
+        class="site-section interests"
         aria-labelledby="interests-title"
       >
-        <div>
-          <h2 id="interests-title">Увлечения</h2>
-          <article class="interest-entry">
-            <h3>Езда на мотоцикле</h3>
+        <div class="interests__content">
+          <h2 id="interests-title" class="heading heading--section">
+            Увлечения
+          </h2>
+          <article class="interests__entry">
+            <h3 class="interests__entry-title heading heading--entry">
+              Езда на мотоцикле
+            </h3>
             <p>
               В свободное время люблю кататься на мотоцикле. Это моё увлечение
               за пределами учёбы и разработки.
             </p>
           </article>
         </div>
-        <aside class="personal-aside">
-          <h2>На связи</h2>
-          <p>
+        <aside class="interests__aside" aria-labelledby="contact-title">
+          <h2 id="contact-title" class="interests__aside-title heading">
+            На связи
+          </h2>
+          <p class="interests__aside-text">
             Написать мне можно в Telegram, а код и проекты посмотреть на GitHub.
           </p>
-          <address>
-            <a
-              class="personal-text-link"
-              href="https://t.me/illidansimo"
-              target="_blank"
-              rel="noreferrer"
-              >Telegram</a
-            ><a
-              class="personal-text-link"
-              href="https://github.com/KvaiGoyn"
-              target="_blank"
-              rel="noreferrer"
-              >GitHub</a
-            >
+          <address class="interests__contacts">
+            <a class="text-link" href="https://t.me/illidansimo" target="_blank" rel="noreferrer">
+              Telegram
+            </a>
+            <a class="text-link" href="https://github.com/KvaiGoyn" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
           </address>
         </aside>
       </section>
     </main>
-    <footer class="personal-footer">
-      <div class="personal-footer-inner">
-        <div>
-          <a class="personal-name" href="index.html">Илья Замятин</a>
-          <p>Fullstack · Санкт-Петербург</p>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__identity">
+          <a class="site-footer__brand" href="index.html">Илья Замятин</a>
+          <p class="site-footer__location">Fullstack · Санкт-Петербург</p>
         </div>
-        <address>
-          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer"
-            >Написать в Telegram</a
-          ><a
-            href="https://github.com/KvaiGoyn"
-            target="_blank"
-            rel="noreferrer"
-            >GitHub</a
-          >
+        <address class="site-footer__links">
+          <a href="https://t.me/illidansimo" target="_blank" rel="noreferrer">
+            Написать в Telegram
+          </a>
+          <a href="https://github.com/KvaiGoyn" target="_blank" rel="noreferrer">GitHub</a>
         </address>
       </div>
     </footer>

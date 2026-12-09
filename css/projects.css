@@ -1,0 +1,43 @@
+.projects__logo {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  padding: 14px;
+}
+
+.project-archive {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--brand-gutter);
+  margin-top: 36px;
+}
+
+.project-archive__item {
+  padding-top: 24px;
+  border-top: 1px solid var(--taupe);
+}
+
+.project-archive__title {
+  margin-bottom: 24px;
+}
+
+.project-archive__stack {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+@media (max-width: 620px) {
+  .projects__logo {
+    grid-column: 1;
+    justify-self: start;
+    padding: 8px;
+  }
+
+  .project-archive {
+    row-gap: 28px;
+  }
+
+  .project-archive__item {
+    grid-column: 1 / 4;
+  }
+}
