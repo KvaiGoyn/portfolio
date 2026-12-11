@@ -1,69 +1,69 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
-    />
-    <title>CyberRES — интерактивная демонстрация</title>
-    <link rel="stylesheet" href="../../css/common.css" />
-    <link rel="stylesheet" href="../workshop.css" />
-    <script src="demo.js" defer></script>
-    <script src="../frame-size.js" defer></script>
-  </head>
-  <body class="site site--demo">
-    <main class="match">
-      <div data-match-scene>
-        <div class="match__team">
-          <h4>Команда A</h4>
-          <span class="match__players" aria-hidden="true">● ● ● ● ●</span>
-          <span class="match__team-count">5 игроков</span>
-        </div>
-        <div class="match__center">
-          <span data-match-map>BO1 · 5 × 5</span>
-          <strong data-match-score>VS</strong>
-          <span data-match-status role="status">
-            Все игроки готовы
-          </span>
-        </div>
-        <div class="match__team match__team--away">
-          <h4>Команда B</h4>
-          <span class="match__players" aria-hidden="true">● ● ● ● ●</span>
-          <span class="match__team-count">5 игроков</span>
-        </div>
-      </div>
-      <section class="map-veto" aria-labelledby="veto-title">
-        <div class="map-veto__heading">
-          <div>
-            <h4 id="veto-title">Вето карт</h4>
-            <p>
-              Исключайте карты по очереди. Последняя остаётся для матча.
-            </p>
-          </div>
-          <span data-veto-progress>0 / 6</span>
-        </div>
-        <p data-veto-turn role="status"></p>
-        <div data-veto-maps></div>
-        <ol data-veto-history aria-label="История исключений"></ol>
-        <div class="map-veto__actions">
-          <button type="button" data-veto-undo disabled>
-            Отменить последний бан
-          </button>
-          <button type="button" data-veto-reset>
-            Начать заново
-          </button>
-          <button
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
+		/>
+		<title>CyberRES — интерактивная демонстрация</title>
+		<link rel="stylesheet" href="../../css/common.css" />
+		<link rel="stylesheet" href="../workshop.css" />
+		<script src="demo.js" defer></script>
+		<script src="../frame-size.js" defer></script>
+	</head>
+	<body class="site site--demo">
+		<main class="match">
+			<div data-match-scene>
+				<div class="match__team">
+					<h4>Команда A</h4>
+					<span class="match__players" aria-hidden="true">● ● ● ● ●</span>
+					<span class="match__team-count">5 игроков</span>
+				</div>
+				<div class="match__center">
+					<span data-match-map>BO1 · 5 × 5</span>
+					<strong data-match-score>VS</strong>
+					<span data-match-status role="status">
+						Все игроки готовы
+					</span>
+				</div>
+				<div class="match__team match__team--away">
+					<h4>Команда B</h4>
+					<span class="match__players" aria-hidden="true">● ● ● ● ●</span>
+					<span class="match__team-count">5 игроков</span>
+				</div>
+			</div>
+			<section class="map-veto" aria-labelledby="veto-title">
+				<div class="map-veto__heading">
+					<div>
+						<h4 id="veto-title">Вето карт</h4>
+						<p>
+							Исключайте карты по очереди. Последняя остаётся для матча.
+						</p>
+					</div>
+					<span data-veto-progress>0 / 6</span>
+				</div>
+				<p data-veto-turn role="status"></p>
+				<div data-veto-maps></div>
+				<ol data-veto-history aria-label="История исключений"></ol>
+				<div class="map-veto__actions">
+					<button type="button" data-veto-undo disabled>
+						Отменить последний бан
+					</button>
+					<button type="button" data-veto-reset>
+						Начать заново
+					</button>
+					<button
 
-            type="button"
-            data-match-start
-            disabled
-          >
-            Сначала завершите вето
-          </button>
-        </div>
-      </section>
-    </main>
-  </body>
+						type="button"
+						data-match-start
+						disabled
+					>
+						Сначала завершите вето
+					</button>
+				</div>
+			</section>
+		</main>
+	</body>
 </html>

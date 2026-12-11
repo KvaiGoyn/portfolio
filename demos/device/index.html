@@ -1,106 +1,106 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'"
-    />
-    <title>Device Service — интерактивный каталог</title>
-    <link rel="stylesheet" href="../../css/common.css" />
-    <link rel="stylesheet" href="demo.css" />
-    <script src="demo.js" defer></script>
-  </head>
-  <body>
-    <a class="catalog-demo__skip-link" href="#main-content">
-      Перейти к содержимому
-    </a>
-    <main id="main-content">
-      <header>
-        <span class="catalog-hero__accent" aria-hidden="true"></span>
-        <h1>
-          <span>Каталог</span>
-          <span>устройств</span>
-        </h1>
-        <span class="catalog-hero__divider" aria-hidden="true"></span>
-        <p>
-          Выберите снаряжение для <strong>ПК 07</strong>
-        </p>
-      </header>
-      <div class="catalog-filters" role="group" aria-label="Категории">
-        <button
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'"
+		/>
+		<title>Device Service — интерактивный каталог</title>
+		<link rel="stylesheet" href="../../css/common.css" />
+		<link rel="stylesheet" href="demo.css" />
+		<script src="demo.js" defer></script>
+	</head>
+	<body>
+		<a class="catalog-demo__skip-link" href="#main-content">
+			Перейти к содержимому
+		</a>
+		<main id="main-content">
+			<header>
+				<span class="catalog-hero__accent" aria-hidden="true"></span>
+				<h1>
+					<span>Каталог</span>
+					<span>устройств</span>
+				</h1>
+				<span class="catalog-hero__divider" aria-hidden="true"></span>
+				<p>
+					Выберите снаряжение для <strong>ПК 07</strong>
+				</p>
+			</header>
+			<div class="catalog-filters" role="group" aria-label="Категории">
+				<button
 
-          type="button"
-          data-filter="all"
-          aria-pressed="true"
-        >
-          Все
-        </button>
-        <button
+					type="button"
+					data-filter="all"
+					aria-pressed="true"
+				>
+					Все
+				</button>
+				<button
 
-          type="button"
-          data-filter="headset"
-          aria-pressed="false"
-        >
-          🎧 Гарнитуры
-        </button>
-        <button
+					type="button"
+					data-filter="headset"
+					aria-pressed="false"
+				>
+					🎧 Гарнитуры
+				</button>
+				<button
 
-          type="button"
-          data-filter="controller"
-          aria-pressed="false"
-        >
-          🎮 Контроллеры
-        </button>
-      </div>
-      <section aria-labelledby="catalog-title">
-        <h2 class="catalog-demo__visually-hidden" id="catalog-title">
-          Каталог устройств
-        </h2>
-        <div id="catalog"></div>
-      </section>
-      <section class="device-basket" aria-labelledby="basket-title">
-        <h2 id="basket-title">Ваш заказ</h2>
-        <p data-basket-summary aria-live="polite">
-          Устройства пока не выбраны
-        </p>
-        <button
+					type="button"
+					data-filter="controller"
+					aria-pressed="false"
+				>
+					🎮 Контроллеры
+				</button>
+			</div>
+			<section aria-labelledby="catalog-title">
+				<h2 class="catalog-demo__visually-hidden" id="catalog-title">
+					Каталог устройств
+				</h2>
+				<div id="catalog"></div>
+			</section>
+			<section class="device-basket" aria-labelledby="basket-title">
+				<h2 id="basket-title">Ваш заказ</h2>
+				<p data-basket-summary aria-live="polite">
+					Устройства пока не выбраны
+				</p>
+				<button
 
-          type="button"
-          data-checkout
-          disabled
-        >
-          Оформить заказ
-        </button>
-      </section>
-      <section
+					type="button"
+					data-checkout
+					disabled
+				>
+					Оформить заказ
+				</button>
+			</section>
+			<section
 
-        data-order-confirmation
-        aria-live="polite"
-        aria-labelledby="order-title"
-        hidden
-      >
-        <span aria-hidden="true">✓</span>
-        <h2 id="order-title">Заказ создан</h2>
-      </section>
-    </main>
-    <dialog
+				data-order-confirmation
+				aria-live="polite"
+				aria-labelledby="order-title"
+				hidden
+			>
+				<span aria-hidden="true">✓</span>
+				<h2 id="order-title">Заказ создан</h2>
+			</section>
+		</main>
+		<dialog
 
-      data-device-dialog
-      aria-labelledby="detail-name"
-    >
-      <button
+			data-device-dialog
+			aria-labelledby="detail-name"
+		>
+			<button
 
-        type="button"
-        data-dialog-close
-        aria-label="Закрыть"
-      >
-        ×
-      </button>
-      <img data-detail-image alt="" />
-      <h2 data-detail-name id="detail-name"></h2>
-      <p data-detail-specs></p>
-    </dialog>
-  </body>
+				type="button"
+				data-dialog-close
+				aria-label="Закрыть"
+			>
+				×
+			</button>
+			<img data-detail-image alt="" />
+			<h2 data-detail-name id="detail-name"></h2>
+			<p data-detail-specs></p>
+		</dialog>
+	</body>
 </html>

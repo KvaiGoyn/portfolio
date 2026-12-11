@@ -1,42 +1,42 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
-    />
-    <title>Booking Notifier — интерактивная демонстрация</title>
-    <link rel="stylesheet" href="../../css/common.css" />
-    <link rel="stylesheet" href="../workshop.css" />
-    <script src="demo.js" defer></script>
-    <script src="../frame-size.js" defer></script>
-  </head>
-  <body class="site site--demo">
-    <main class="booking">
-      <div class="booking__ticket">
-        <span class="booking__place">Res Space</span>
-        <strong>ПК 07</strong>
-        <span>18:00 — 20:00</span>
-        <div class="booking__seat-map" aria-hidden="true">
-          ▣ ▣ ▣ ▣<br />▣ ▣ <strong>▣</strong> ▣
-        </div>
-        <button type="button" data-booking-action>
-          Создать бронь
-        </button>
-      </div>
-      <span class="booking__arrow" aria-hidden="true">→</span>
-      <div data-booking-message role="status">
-        <span>Telegram · команда клуба</span>
-        <strong data-booking-title>
-          Ожидаем событие
-        </strong>
-        <p data-booking-text>
-          Создайте бронь на соседнем экране.
-        </p>
-        <small data-booking-meta hidden></small>
-      </div>
-    </main>
-  </body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
+		/>
+		<title>Booking Notifier — интерактивная демонстрация</title>
+		<link rel="stylesheet" href="../../css/common.css" />
+		<link rel="stylesheet" href="../workshop.css" />
+		<script src="demo.js" defer></script>
+		<script src="../frame-size.js" defer></script>
+	</head>
+	<body class="site site--demo">
+		<main class="booking">
+			<div class="booking__ticket">
+				<span class="booking__place">Res Space</span>
+				<strong>ПК 07</strong>
+				<span>18:00 — 20:00</span>
+				<div class="booking__seat-map" aria-hidden="true">
+					▣ ▣ ▣ ▣<br />▣ ▣ <strong>▣</strong> ▣
+				</div>
+				<button type="button" data-booking-action>
+					Создать бронь
+				</button>
+			</div>
+			<span class="booking__arrow" aria-hidden="true">→</span>
+			<div data-booking-message role="status">
+				<span>Telegram · команда клуба</span>
+				<strong data-booking-title>
+					Ожидаем событие
+				</strong>
+				<p data-booking-text>
+					Создайте бронь на соседнем экране.
+				</p>
+				<small data-booking-meta hidden></small>
+			</div>
+		</main>
+	</body>
 </html>

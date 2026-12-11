@@ -1,49 +1,49 @@
 .interests {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--brand-gutter);
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--brand-gutter);
 }
 
 .interests > div {
-  grid-column: 1 / 3;
+	grid-column: 1 / 3;
 }
 
 .interests > aside {
-  grid-column: 3;
+	grid-column: 3;
 }
 
 .interests aside h2 {
-  margin-bottom: 26px;
-  font-size: 20px;
+	margin-bottom: 26px;
+	font-size: 20px;
 }
 
 .interests aside p {
-  margin-bottom: 24px;
+	margin-bottom: 24px;
 }
 
 .interests article {
-  padding: 12px 0 28px;
+	padding: 12px 0 28px;
 }
 
 .interests article h3 {
-  margin-bottom: 24px;
+	margin-bottom: 24px;
 }
 
 .interests address {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  font-style: normal;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	font-style: normal;
 }
 
 @media (max-width: 620px) {
-  .interests > div,
-  .interests > aside {
-    grid-column: 1 / 4;
-  }
+	.interests > div,
+	.interests > aside {
+		grid-column: 1 / 4;
+	}
 
-  .interests > aside {
-    padding-top: 28px;
-    border-top: 1px solid var(--taupe);
-  }
+	.interests > aside {
+		padding-top: 28px;
+		border-top: 1px solid var(--taupe);
+	}
 }
