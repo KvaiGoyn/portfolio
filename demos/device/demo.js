@@ -13,7 +13,7 @@ const devices = [
   },
 ];
 const quantities = { headset: 0, controller: 0 };
-const demo = document.querySelector(".catalog-demo-page");
+const demo = document.body;
 const $ = (selector) => demo.querySelector(selector);
 let filter = "all";
 
@@ -24,32 +24,32 @@ function render() {
       (device) => `
         <article class="device-card ${quantities[device.id] ? "device-card--selected" : ""}">
           <button
-            class="device-card__image"
+
             type="button"
             data-details="${device.id}"
             aria-label="Подробнее: ${device.name}"
           >
             <img src="${device.image}" alt="${device.name}" loading="lazy">
           </button>
-          <div class="device-card__content">
-            <h3 class="device-card__name">${device.name}</h3>
-            <ul class="device-card__specs">
-              ${device.specs.map((spec) => `<li class="device-card__spec">${spec}</li>`).join("")}
+          <div>
+            <h3>${device.name}</h3>
+            <ul>
+              ${device.specs.map((spec) => `<li>${spec}</li>`).join("")}
             </ul>
             <div class="device-card__bottom">
-              <span class="device-card__availability">в наличии · 2</span>
+              <span>в наличии · 2</span>
               <div class="device-card__quantity" role="group" aria-label="Количество: ${device.name}">
                 <button
-                  class="device-card__quantity-button"
+
                   type="button"
                   data-id="${device.id}"
                   data-delta="-1"
                   aria-label="Убрать ${device.name}"
                   ${quantities[device.id] === 0 ? "disabled" : ""}
                 >−</button>
-                <output class="device-card__quantity-value">${quantities[device.id]}</output>
+                <output>${quantities[device.id]}</output>
                 <button
-                  class="device-card__quantity-button"
+
                   type="button"
                   data-id="${device.id}"
                   data-delta="1"

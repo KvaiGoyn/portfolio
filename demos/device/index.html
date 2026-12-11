@@ -12,25 +12,25 @@
     <link rel="stylesheet" href="demo.css" />
     <script src="demo.js" defer></script>
   </head>
-  <body class="catalog-demo-page">
+  <body>
     <a class="catalog-demo__skip-link" href="#main-content">
       Перейти к содержимому
     </a>
-    <main class="catalog-demo" id="main-content">
-      <header class="catalog-hero">
+    <main id="main-content">
+      <header>
         <span class="catalog-hero__accent" aria-hidden="true"></span>
-        <h1 class="catalog-hero__title">
-          <span class="catalog-hero__title-line">Каталог</span>
-          <span class="catalog-hero__title-subline">устройств</span>
+        <h1>
+          <span>Каталог</span>
+          <span>устройств</span>
         </h1>
         <span class="catalog-hero__divider" aria-hidden="true"></span>
-        <p class="catalog-hero__description">
-          Выберите снаряжение для <strong class="catalog-hero__device">ПК 07</strong>
+        <p>
+          Выберите снаряжение для <strong>ПК 07</strong>
         </p>
       </header>
       <div class="catalog-filters" role="group" aria-label="Категории">
         <button
-          class="catalog-filters__button"
+
           type="button"
           data-filter="all"
           aria-pressed="true"
@@ -38,7 +38,7 @@
           Все
         </button>
         <button
-          class="catalog-filters__button"
+
           type="button"
           data-filter="headset"
           aria-pressed="false"
@@ -46,7 +46,7 @@
           🎧 Гарнитуры
         </button>
         <button
-          class="catalog-filters__button"
+
           type="button"
           data-filter="controller"
           aria-pressed="false"
@@ -58,15 +58,15 @@
         <h2 class="catalog-demo__visually-hidden" id="catalog-title">
           Каталог устройств
         </h2>
-        <div class="device-grid" id="catalog"></div>
+        <div id="catalog"></div>
       </section>
       <section class="device-basket" aria-labelledby="basket-title">
-        <h2 class="device-basket__title" id="basket-title">Ваш заказ</h2>
-        <p class="device-basket__summary" data-basket-summary aria-live="polite">
+        <h2 id="basket-title">Ваш заказ</h2>
+        <p data-basket-summary aria-live="polite">
           Устройства пока не выбраны
         </p>
         <button
-          class="device-basket__checkout"
+
           type="button"
           data-checkout
           disabled
@@ -75,32 +75,32 @@
         </button>
       </section>
       <section
-        class="order-confirmation"
+
         data-order-confirmation
         aria-live="polite"
         aria-labelledby="order-title"
         hidden
       >
-        <span class="order-confirmation__icon" aria-hidden="true">✓</span>
-        <h2 class="order-confirmation__title" id="order-title">Заказ создан</h2>
+        <span aria-hidden="true">✓</span>
+        <h2 id="order-title">Заказ создан</h2>
       </section>
     </main>
     <dialog
-      class="device-dialog"
+
       data-device-dialog
       aria-labelledby="detail-name"
     >
       <button
-        class="device-dialog__close"
+
         type="button"
         data-dialog-close
         aria-label="Закрыть"
       >
         ×
       </button>
-      <img class="device-dialog__image" data-detail-image alt="" />
-      <h2 class="device-dialog__title" data-detail-name id="detail-name"></h2>
-      <p class="device-dialog__specs" data-detail-specs></p>
+      <img data-detail-image alt="" />
+      <h2 data-detail-name id="detail-name"></h2>
+      <p data-detail-specs></p>
     </dialog>
   </body>
 </html>

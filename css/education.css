@@ -6,16 +6,16 @@
   border-top: 1px solid var(--taupe);
 }
 
-.education__category {
+.education__entry > p {
   font-size: 14px;
   letter-spacing: 0;
 }
 
-.education__content {
+.education__entry > div {
   grid-column: 2 / 4;
 }
 
-.education__title {
+.education__entry h2 {
   margin-bottom: 28px;
 }
 
@@ -24,11 +24,11 @@
   font-size: 20px;
 }
 
-.education__description {
+.education__entry > div > p:not(.education__detail) {
   max-width: 65ch;
 }
 
-.education__topics {
+.education__entry .chronology {
   margin-top: 36px;
 }
 
@@ -39,7 +39,7 @@
   border-top: 1px solid var(--taupe);
 }
 
-.education-note__title {
+.education-note h2 {
   margin-bottom: 26px;
 }
 
@@ -49,8 +49,8 @@
     padding: 32px 0;
   }
 
-  .education__category,
-  .education__content {
+  .education__entry > p,
+  .education__entry > div {
     grid-column: 1 / 4;
   }
 

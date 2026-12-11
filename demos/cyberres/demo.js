@@ -19,13 +19,13 @@ maps.innerHTML = mapPool
   .map(
     (name, index) => `
       <button
-        class="map-veto__map"
+
         type="button"
         data-map="${index}"
         aria-label="Исключить ${name}"
       >
         <span class="map-veto__art" aria-hidden="true"><span></span><span></span><span></span></span>
-        <strong class="map-veto__name">${name}</strong>
+        <strong>${name}</strong>
         <span class="map-veto__state">Исключить</span>
       </button>
     `,
@@ -79,9 +79,9 @@ function renderVeto() {
   query("[data-veto-history]").innerHTML = bans
     .map(
       (index, turn) => `
-        <li class="map-veto__history-item">
-          <span class="map-veto__history-team">${turn % 2 === 0 ? "A" : "B"}</span>
-          <del class="map-veto__history-map">${mapPool[index]}</del>
+        <li>
+          <span>${turn % 2 === 0 ? "A" : "B"}</span>
+          <del>${mapPool[index]}</del>
         </li>
       `,
     )

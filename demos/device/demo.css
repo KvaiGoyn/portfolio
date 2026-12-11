@@ -73,13 +73,13 @@ button:focus-visible {
   background: var(--device-surface-2);
 }
 
-.catalog-demo {
+main {
   max-width: 800px;
   padding: 0 20px 24px;
   margin: 0 auto;
 }
 
-.catalog-hero {
+main > header {
   position: relative;
   padding: 24px 0 16px;
 }
@@ -93,7 +93,7 @@ button:focus-visible {
   background: var(--device-gold);
 }
 
-.catalog-hero__title {
+main header h1 {
   display: flex;
   flex-direction: column;
   gap: 0;
@@ -101,7 +101,7 @@ button:focus-visible {
   line-height: 1;
 }
 
-.catalog-hero__title-line {
+main header h1 span:first-child {
   color: var(--device-text-strong);
   font-size: 36px;
   font-weight: 700;
@@ -109,7 +109,7 @@ button:focus-visible {
   letter-spacing: -0.04em;
 }
 
-.catalog-hero__title-subline {
+main header h1 span:last-child {
   margin-top: 2px;
   color: var(--device-text-muted);
   font-size: 28px;
@@ -131,13 +131,13 @@ button:focus-visible {
   );
 }
 
-.catalog-hero__description {
+main header p {
   color: var(--device-text-muted);
   font-size: 14px;
   line-height: 1.4;
 }
 
-.catalog-hero__device {
+main header strong {
   color: var(--device-gold);
   font-weight: 600;
 }
@@ -149,8 +149,8 @@ button:focus-visible {
   margin-bottom: 18px;
 }
 
-.catalog-filters__button,
-.device-basket__checkout {
+.catalog-filters button,
+[data-checkout] {
   padding: 10px 15px;
   border: 1px solid var(--device-border-light);
   border-radius: 100px;
@@ -159,22 +159,22 @@ button:focus-visible {
   cursor: pointer;
 }
 
-.catalog-filters__button[aria-pressed="true"],
-.device-basket__checkout {
+.catalog-filters button[aria-pressed="true"],
+[data-checkout] {
   border-color: var(--device-gold);
   color: var(--device-gold);
 }
 
-.device-basket__checkout:disabled {
+[data-checkout]:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
 
-.device-basket__checkout:not(:disabled) {
+[data-checkout]:not(:disabled) {
   min-height: 44px;
 }
 
-.device-grid {
+#catalog {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
@@ -221,7 +221,7 @@ button:focus-visible {
   border-color: rgba(212, 165, 74, 0.3);
 }
 
-.device-card__image {
+.device-card > button {
   position: relative;
   display: flex;
   align-items: center;
@@ -235,7 +235,7 @@ button:focus-visible {
   cursor: pointer;
 }
 
-.device-card__image img {
+.device-card > button img {
   position: relative;
   z-index: 1;
   display: block;
@@ -245,11 +245,11 @@ button:focus-visible {
   transition: transform 0.3s ease;
 }
 
-.device-card:hover .device-card__image img {
+.device-card:hover > button img {
   transform: scale(1.04);
 }
 
-.device-card__content {
+.device-card > div {
   position: relative;
   z-index: 1;
   display: flex;
@@ -258,7 +258,7 @@ button:focus-visible {
   padding: 12px 14px 14px;
 }
 
-.device-card__name {
+.device-card h3 {
   display: -webkit-box;
   overflow: hidden;
   margin: 0;
@@ -271,7 +271,7 @@ button:focus-visible {
   -webkit-line-clamp: 2;
 }
 
-.device-card__specs {
+.device-card ul {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
@@ -280,7 +280,7 @@ button:focus-visible {
   list-style: none;
 }
 
-.device-card__spec {
+.device-card li {
   padding: 2px 8px;
   border-radius: 6px;
   background: var(--device-bg-2);
@@ -299,7 +299,7 @@ button:focus-visible {
   margin-top: 2px;
 }
 
-.device-card__availability {
+.device-card__bottom > span {
   color: rgba(34, 197, 94, 0.7);
   font-size: 11px;
   font-weight: 500;
@@ -315,7 +315,7 @@ button:focus-visible {
   background: var(--device-gold-dim);
 }
 
-.device-card__quantity-button {
+.device-card__quantity button {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -329,20 +329,20 @@ button:focus-visible {
   transition: background 0.15s;
 }
 
-.device-card__quantity-button:hover {
+.device-card__quantity button:hover {
   background: rgba(212, 165, 74, 0.15);
 }
 
-.device-card__quantity-button:active {
+.device-card__quantity button:active {
   transform: scale(0.9);
 }
 
-.device-card__quantity-button:disabled {
+.device-card__quantity button:disabled {
   opacity: 0.3;
   cursor: not-allowed;
 }
 
-.device-card__quantity-value {
+.device-card__quantity output {
   min-width: 22px;
   color: var(--device-gold);
   font-size: 14px;
@@ -356,32 +356,32 @@ button:focus-visible {
   border-top: 1px solid var(--device-border-light);
 }
 
-.device-basket__title,
-.device-dialog__title {
+.device-basket h2,
+dialog h2 {
   color: var(--device-text-strong);
   font-size: 19px;
 }
 
-.device-basket__summary {
+[data-basket-summary] {
   margin: 12px 0;
   font-size: 13px;
 }
 
-.order-confirmation {
+[data-order-confirmation] {
   padding: 20px 0;
 }
 
-.order-confirmation__icon {
+[data-order-confirmation] > span {
   color: var(--device-gold);
   font-size: 40px;
 }
 
-.order-confirmation__title {
+[data-order-confirmation] h2 {
   color: var(--device-text-strong);
   font-size: 19px;
 }
 
-.device-dialog {
+dialog {
   width: min(90%, 420px);
   padding: 28px;
   border: 1px solid var(--device-border-light);
@@ -390,12 +390,12 @@ button:focus-visible {
   color: var(--device-text);
 }
 
-.device-dialog::backdrop {
+dialog::backdrop {
   background: #000b;
   backdrop-filter: blur(8px);
 }
 
-.device-dialog__close {
+dialog button {
   float: right;
   border: 0;
   background: none;
@@ -404,7 +404,7 @@ button:focus-visible {
   cursor: pointer;
 }
 
-.device-dialog__image {
+dialog img {
   display: block;
   width: min(100%, 260px);
   height: 220px;
@@ -412,41 +412,41 @@ button:focus-visible {
   object-fit: contain;
 }
 
-.device-dialog__specs {
+dialog p {
   font-size: 13px;
 }
 
 @media (max-width: 420px) {
-  .catalog-demo {
+  main {
     padding: 0 12px;
   }
 
-  .device-grid {
+  #catalog {
     gap: 8px;
   }
 
-  .device-card__content {
+  .device-card > div {
     padding: 10px;
   }
 
-  .device-card__name {
+  .device-card h3 {
     min-height: 34px;
   }
 
-  .device-card__availability {
+  .device-card__bottom > span {
     font-size: 10px;
   }
 
-  .catalog-filters__button {
+  .catalog-filters button {
     padding: 8px 10px;
     font-size: 12px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .catalog-demo-page *,
-  .catalog-demo-page *::before,
-  .catalog-demo-page *::after {
+  body *,
+  body *::before,
+  body *::after {
     transition: none !important;
     animation: none !important;
   }
